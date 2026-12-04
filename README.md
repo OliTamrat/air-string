@@ -28,3 +28,7 @@ Instruments: guitar (Karplus-Strong), piano, sax and a drum kit where each strin
 ## Status
 
 Synthesis, gesture logic (with simulated hand landmarks), song mode, recording and touch input are tested in headless Chrome. Real-camera hand tracking and gesture thresholds still need tuning on real devices.
+
+## Credits
+
+Air Strings uses MediaPipe Tasks Vision (Apache 2.0) and the Fredoka typeface (SIL OFL 1.1). Full credits and license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
